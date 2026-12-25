@@ -19,6 +19,7 @@ brew 'colima'
 brew 'docker'
 brew 'docker-buildx'
 brew 'docker-compose'
+brew 'docker-credential-helper'
 
 # for ruby-build
 # see https://github.com/rbenv/ruby-build/wiki#macos
