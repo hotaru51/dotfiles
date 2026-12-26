@@ -20,6 +20,7 @@ brew 'docker'
 brew 'docker-buildx'
 brew 'docker-compose'
 brew 'docker-credential-helper'
+brew 'pass' if OS.linux?
 
 # for ruby-build
 # see https://github.com/rbenv/ruby-build/wiki#macos
